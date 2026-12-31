@@ -1,6 +1,6 @@
 # 汐渡 Tidecross
 
-面向 ColorOS 17 / Android 17 的独立 libxposed（LSPosed 现代 API）模块：守护 Apple Watch 连接，补充 iPhone → OPPO 通知的逐应用放行，显示 iPhone 连接状态与进程守护心跳，复用 OPPO 原生规则拦截 iPhone 骚扰来电，并提供本地通知内容历史、自定义通知大图标包与应用内更新。
+ColorOS 17 / Android 17 的 LSPosed（libxposed 现代 API）守护插件：守护 Apple Watch 连接，补充 iPhone → OPPO 通知的逐应用放行，显示 iPhone 连接状态与进程守护心跳，复用 OPPO 原生规则拦截 iPhone 骚扰来电，并提供本地通知内容历史、自定义通知大图标包与应用内更新。
 
 > 本项目与 OPPO、Apple、小米及 LSPosed 官方均无关联。自有代码以 GPL-3.0-only 发布。
 
@@ -42,7 +42,7 @@
 
 ## 安装
 
-1. 从本仓库的 Release 下载 `Tidecross-v1.2.6.apk` 并安装（项目签名，可直接从 v1.0.0 / v1.0.1 / v1.1.0 / v1.2.0 / v1.2.2 / v1.2.6 系列覆盖升级）。
+1. 从本仓库的 Release 下载 `Tidecross-v1.2.7.apk` 并安装（项目签名；v1.2.7 起包名为 `io.github.afive956.tidecross`，旧版 `org.oppobridge.diagnostic` 不能覆盖升级，请先卸载旧版再安装，旧数据不迁移）。
 2. 在 LSPosed 中启用「汐渡」，作用域勾选 OPPO 健康与 OPPO 互联；需要来电保护时再勾选电话。
 3. 打开汐渡，按首页提示与设置页「模块适配」确认状态，按需开启各功能。
 
