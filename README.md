@@ -51,7 +51,7 @@ ColorOS 17 / Android 17 的 LSPosed（libxposed 现代 API）守护插件：守�
 
 ## 安装
 
-1. 从本仓库的 Release 下载 `Tidecross-v1.2.8.apk` 并安装（项目签名；v1.2.7 起包名为 `io.github.afive956.tidecross`，旧版 `org.oppobridge.diagnostic` 不能覆盖升级，请先卸载旧版再安装，旧数据不迁移）。
+1. 从本仓库的 Release 下载 `Tidecross-v1.2.9.apk` 并安装（项目签名；v1.2.7 起包名为 `io.github.afive956.tidecross`，旧版 `org.oppobridge.diagnostic` 不能覆盖升级，请先卸载旧版再安装，旧数据不迁移）。如果当前是 v1.2.7 或 v1.2.8，应用内“安装更新”会提示无法启动安装，请从这个 Release 手动安装一次 v1.2.9；之后可继续使用应用内更新。
 2. 在 LSPosed 中启用「汐渡」，作用域勾选 OPPO 健康与 OPPO 互联；需要来电保护时再勾选电话。
 3. 打开汐渡，按首页提示与设置页「模块适配」确认状态，按需开启各功能。
 
